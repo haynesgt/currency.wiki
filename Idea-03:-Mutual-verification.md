@@ -1,0 +1,1 @@
+While only one server is required to get to the next block of transactions, much information may be hard to verify, and it is important that many servers can prove that they all agree on specific outcomes.
